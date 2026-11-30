@@ -1053,7 +1053,7 @@ export const petpetDays = [{
 		    day: "29",
 		    petpet: "Ammos Spitter",
 		    class: "purple",
-            upcoming: "Today",
+            upcoming: "No",
             key: "spitter",
             evolution: "Evolved",
             clan: "Alpha",
