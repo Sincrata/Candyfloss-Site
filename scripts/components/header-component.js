@@ -225,7 +225,7 @@ const currentData2 = monthlyContent2[month_header];
 const randomIndex2 = Math.floor(Math.random() * currentData2.imgPool.length);
 const chosenImage2 = currentData2.imgPool[randomIndex2];
 
-var logo = "/assets/logos/logo.gif";
+var logo = "/assets/logos/christmas.png";
 if(month_header == 9){
   logo = "/assets/logos/halloween.gif";
   document.addEventListener("DOMContentLoaded", () => {

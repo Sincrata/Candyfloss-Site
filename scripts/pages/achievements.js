@@ -143,7 +143,7 @@ export default function generateAchievementPage(data) {
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<link rel="stylesheet" href="/css/general.css">
+	<link rel="stylesheet" href="/css/holiday.css">
     <link rel="stylesheet" href="achievements.css">
 	<link rel="preload" href="/assets/logos/logo.gif" as="image">
 	<script src="/scripts/components/header-component.js"></script>

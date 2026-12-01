@@ -54,18 +54,18 @@
 	background-size: cover;
 	box-sizing: border-box;
 	width: 30%;
-	box-shadow: 5px 5px 5px 5px #140c38;
+	box-shadow: 5px 5px 5px 5px #888C8F;
 
 }
 
 .event-link {
-	color: #dbd0fd;
+	color: #2b6b58;
 	display: block;
 	display: block;
 }
 
 .event-link:hover {
-	color: #caedf7;
+	color: #4ec5a2;
 	display: block;
 }
 
@@ -75,9 +75,9 @@
 	max-height: 500px;
 	padding: 5px;
 	margin-top: 0px;
-	background-color: #403175;
-	border-radius: 0px 5px 5px 0px;
-	box-shadow: 5px 5px 5px 5px #140c38;
+  background-color: #B4BEC4;
+  border-radius: 5px;
+  box-shadow: 5px 5px 5px 5px #888C8F;
 	margin: 0px 0px 0px 0px;
 	margin-right: 15px;
 }
@@ -88,8 +88,8 @@
 	min-height: 30vh;
 	padding: 5px;
 	margin-top: 0px;
-	background-color: #403175;
-	box-shadow: 12px 5px 5px 5px #140c38;
+  background-color: #B4BEC4;
+  box-shadow: 5px 5px 5px 5px #888C8F;
 	margin: 0px 0px 0px 0px;
 	margin-right: 0px;
 }
@@ -100,13 +100,13 @@
 	box-sizing: border-box;
 	width: 30%;
 	min-height: 30vh;
-	box-shadow: 5px 5px 5px 5px #140c38;
+	box-shadow: 5px 5px 5px 5px #888C8F;
 }
 
 .top5 {
 
-	background-color: #403175;
-	box-shadow: 5px 5px 5px 5px #140c38;
+	background-color: #b4bec4;
+	box-shadow: 5px 5px 5px 5px #888C8F;
 	border-radius: 5px 0px 0px 5px;
 }
 
@@ -117,7 +117,7 @@
 	border-radius: 100px;
 	background-position: center;
 	background-size: 100%;
-	background-color: #584894;
+	background-color: #888C8F;
 }
 
 .row-art {
@@ -170,7 +170,10 @@
 }
 
 #current-events a {
-	color: #d9c5ff;
+	color: #2d5c28;
+}
+#current-events a:hover {
+	color: #5ca054;
 }
 
 

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>CF Jack-o-Floss Event</title>
+	<link rel="stylesheet" href="/css/holiday.css">
+	<link rel="stylesheet" href="/shops/gacha.css">
+	<script src="/scripts/components/header-component.js"></script>
+	<script src="/scripts/components/footer-component.js"></script>
+	<script src="/scripts/components/navbar-component.js"></script>
+	<link rel="preload" href="https://f2.toyhou.se/file/f2-toyhou-se/images/78246034_RXM90nLk0IwTt2W.png" as="image">
+	<link rel="preload" href="/assets/logos/logo.gif" as="image">
+	<link rel="icon" href="/assets/icons/Planet.ico">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+   	<style>
+		#gacha-mobile{
+			display: none;
+		}
+		#intro{
+			width: 80%;
+		}
+		.input {
+    			width: 25%;
+    			padding: 6px 16px;
+    			border: 2px solid #c5eaff;
+    			border-radius: 8px;
+    			background: #f7f2ff;
+    			color: #48748d;
+    			font-size: 1rem;
+    			transition: border-color 0.2s ease, box-shadow 0.2s ease;
+			margin-bottom: 15px;
+			margin-top: 15px;
+		}
+
+		.input:focus {
+    			border-color: #af2020;
+    			box-shadow: 0 0 6px rgba(201, 91, 91, 0.5);
+    			outline: none;
+		}
+		.img-col.inner-card{
+			width: 70%;
+		}
+		#submit-stock{
+			width:50%;
+		}
+		#ball{
+			width: 100%;
+			max-width: 200px;
+			display: inline-block;
+			margin: auto;
+		}
+		@media (max-width: 1000px) {
+ 			#gacha{
+ 				display:none;
+ 			}
+ 			#gacha-mobile{
+ 				display: block;
+ 				width: 60%;
+				margin: auto;
+ 			}
+			#img-col{
+				display: none;
+			}
+			.inner-card{
+				width: 90%;
+			}
+ 		}
+		@media (max-width: 800px) {
+			.row{
+				flex-direction:column;
+			}
+ 			#gacha{
+ 				display:none;
+ 			}
+ 			#gacha-mobile{
+ 				display: inline;
+ 				width: 80%;
+ 			}
+			#img-col{
+				display: none;
+			}
+			.img-col.inner-card{
+				width: 100%;
+			}
+			#gacha-pic{
+				max-width: 100%;
+			}
+			#bottom-cards{
+				flex-direction: column;
+				align-items: center;
+				width: 90%;
+			}
+			#submit-stock{
+				width: 100%;
+			}
+			.col-5{
+				width: 100%;
+			}
+ 		}
+		@media (max-width: 500px) {
+			#banner{min-width:90%;
+			background-size:10px;
+			background-position:left;
+		}
+		#intro{
+			min-width:90%;
+		}
+			.img-col.inner-card{
+				width: 100%;
+			}
+			.row{
+				flex-direction:column;
+			}
+ 			#gacha-mobile{
+ 				width: 80%;
+ 			}
+ 		}
+
+		
+    	</style>
+</head>
+<body>
+<header loading="eager">
+	<main-header></main-header>
+</header>
+<main>
+	<nav-bar></nav-bar>
+	<center>
+		
+		<div class="card" id="banner" style="max-height:200px;margin:0px;padding:0px;box-sizing:border-box;background-image:url(/assets/events/giftboxbingo/ad.png);background-size:cover;background-position:top right;margin-bottom:-5px; margin-top:25px;border-radius: 5px 5px 0 0 ;box-shadow:5px -7px 5px 5px #627f92;min-height:300px;">
+			 </div>
+		<div class="card" id="intro" style="width:60%;margin:0px;padding:0px;box-sizing:border-box;border-radius:  0px 0px 5px 5px ;box-shadow:5px 5px 5px 5px #627f92;"><br>
+
+		<div class="row">
+					<div class="img-col inner-card" style="min-width:100%;"><br>
+                        <span><h2>Grab a Bingo Card and jump into the game! </h2>
+				You can join the game in the discord at any time during the month of December!
+Fill out your bingo card as the pulls are dropped in the community discord all across the 25 days leading up to Christmas! 
+Complete the 3 bingo challenges to earn awesome prizes including a chance for one of the one hundred mystery floss gift boxes! 
+On Christmas all the gifts will be opened to reveal a matching candyfloss design inside!<br></span>
+			<br>
+			 
+                        <a class = "button" href="https://toyhou.se/~world/53663.the-candyfloss/page/88594.candyfloss-discord">Register in the Discord</a>  
+			 
+                
+			</div></div>
+			 		<div class="row">
+					<div class="img-col inner-card" style="min-width:50%;"><br>
+                        <span><h2>How to Play </h2> 
+							Once you register below, your name will be added to the game docs and a 
+                            bingo card will appear in your Event Achievements on the Website! Once you've been added to the game, grab your card to start finding your bingo matches!<br><br></span><img src="/assets/events/giftboxbingo/card.png" style="margin:auto;max-width:100%;">
+			<br><span>  <br> 🕧 Twice a day, at 6 pm and 6 am cst, a bingo pull will be dropped in ⁠the 🎁"pulls" channel in the discord! This will show a square # and a requirement 
+                description! Here are some examples of what those will look like! To complete the bingo square that was pulled you must find a Candyfloss who meets the 
+                requirements and submit them!<img src="/assets/events/giftboxbingo/pull3.png" style="margin:auto;max-width:100%;"><img src="/assets/events/giftboxbingo/pull1.png" style="margin:auto;max-width:100%;"><img src="/assets/events/giftboxbingo/pull2.png" style="margin:auto;max-width:100%;">
+<br><br>To qualify for a bingo pull the Candyfloss you submit must either be from your personal collection, or from the collection of someone who has given permission for you to use their 
+floss! Check out the ⁠🎁"floss-donations" channel in the discord to find links to people's floss who are ok with you using their characters in the bingo!<br><br>
+To qualify, they must also have not yet been used on any other bingo square by ANY player!<br>They must be a totally unique floss for every bingo square! 
+To check and see if a floss has been used before, you can see all approved bingo squares in the ⁠🎁"approved-submissions" forum!
+ <br><br>
+			    <h3>For Art Requirements</h3>
+		Must be drawn entirely by you or another user, No Ai, Credited assets and bases are OK!<br><br>Must be completed past the lineart stage, this means no sloppy or unfinished sketches. 
+        Coloring is required. Shading and back grounds are optional.
+<br><br>Must be accurate to Candyfloss anatomy and individual designs for featured floss. Chibi proportions are okay.
+<br><br>Must feature at least one Candyfloss prominently, this means you can see more than half of their body and face, and they are not turned away from the Veiwer.
+<br><br>and of course it must comply with the requirement listed on the square it's trying to dob.
+<br><br><h3>Rules to Remember</h3>The present box in the center of the card is a Free Space! This is always completed and can be used freely for any of your bingos!~<br><br>
+You can only submit 1 time for each of the 3 bingo types!<br><br>
+🎁 Once you receive the gift in your inventory you cannot trade it away, however after it's opened and the floss inside is revealed you are free to trade them in ⁠event-trading ! 
+
+ 			 </span>
+
+                        
+			<br> 
+			<br>
+                </div><div class="img-col" style="float:right;"><img src="/assets/events/giftboxbingo/gifts.png" style="margin:auto;max-width:100%;"><br>
+					<div class="img-col inner-card"> <h2>Three ways to win</h2> 
+ 	There are three prizes you can win by completing your bingo squares in three unique ways!
+<br><br><h1>Any Line!</h1>Complete any line to win your Line Bingo! This will award you with <b>12 floss coins!</b>
+<br><br><img src="/assets/events/giftboxbingo/bingo.png" style="margin:auto;max-width:100%;">
+
+<br><h1>C-A-N-D-Y!</h1>Complete the CANDY bingo by marking off any 5 squarees that spell out CANDY! This awards you with a <b>Rare Candyfloss MYO slot</b> for you to use! <br>
+ 
+<br><img src="/assets/events/giftboxbingo/candy1.png" style="margin:auto;max-width:100%;"><img src="/assets/events/giftboxbingo/candy2.png" style="margin:auto;max-width:100%;">
+
+<br><h1>Black Out!</h1>
+Complete black out by marking off every square on your card! Every single square will be pulled by Christmas!  Particularly difficult squares may even be repulled at admin discretion, 
+so if you do your best, everyone can get a black out before the game ends on December 31st!<br><br>
+<br><img src="/assets/events/giftboxbingo/blackout.png" style="margin:auto;max-width:100%;"><br>🎁 The first 100 players who complete black out will receive a gift in their inventory which will be opened on Christmas to reveal a <b>candyfloss design inside! </b>
+If more than 100 players complete black out they will receive a consolation prize of equal value (to be determined)<br>
+</div>
+  </div></div>
+  
+                         	 		 
+					  <br></div></span>
+	 
+              
+
+			<br></div>
+</div>
+<!-----------------------BOTTOM CARDS----------------------->
+		
+
+
+	</center>
+</main> 
+<footer>
+	<main-footer></main-footer>
+</footer>
+<script>
+	document.getElementById("nav-toggle").addEventListener("click", () => {
+    		document.getElementById("nav-wrapper").classList.toggle("open");
+	});
+
+	document.querySelectorAll(".dropdown > a").forEach(link => {
+    	link.addEventListener("click", (e) => {
+        	if (window.innerWidth > 700) return;
+
+        	e.preventDefault();
+        	const dropdown = link.nextElementSibling;
+        	dropdown.classList.toggle("open");
+    	});
+	});
+
+
+async function main() {
+	var username = "";
+	const button = document.getElementById("submit");
+	const input = document.getElementById("username");
+	const box = document.getElementById("coin-box"); //need to add revealed class
+	const count = document.getElementById("coin-count");
+
+		function capitalizeFirstWord(str) {
+    			if (!str) return "";
+    			const [first, ...rest] = str.trim().split(/\s+/);
+    			return first.charAt(0).toUpperCase() + first.slice(1).toLowerCase() + 
+           			(rest.length ? " " + rest.join(" ") : "");
+		}
+
+
+
+
+		async function fetchCSV(url) {
+    			const res = await fetch(url);
+    			const text = await res.text();
+    			return text;
+		}
+
+		function parseCSV(text) {
+    			return text
+        		.trim()
+        		.split(/\r?\n/)
+        		.map(line =>
+            			line
+                	.split(",")
+                	.map(cell => cell.replace(/^"|"$/g, "")) // strip surrounding quotes
+        		);
+		}
+
+		function filterRows(rows, colAName, colAValue) {
+    			const header = rows[0];
+    			const data = rows.slice(1);
+
+    			const colAIndex = header.indexOf(colAName);
+
+    			if (colAIndex === -1) {
+        		console.error("Column name not found in header:", { header, colAName});
+        		return [];
+    			}
+
+    			const maxIndex = colAIndex;
+
+    			return data.filter(row => {
+        			if (!row || row.length <= maxIndex) {
+            			// too short to safely read both columns → ignore
+            			return false;
+        			}
+
+        			const a = row[colAIndex];
+
+        			if (a == null) {
+            				return false;
+        			}
+
+        			return a.toLowerCase() === colAValue.toLowerCase();
+    			});
+		}
+
+		async function loadFilteredCoinData() {
+    			const url = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTw3S46YYItCsz-DeaZN1uv9hAcoDG8RyVHyATRpYpJsWFM7H9shhrQfEdaDxxCWJF5Wskbx09JSdfH/pub?gid=913397617&single=true&output=csv";
+
+    			const csv = await fetchCSV(url);
+    			const rows = parseCSV(csv);
+
+    			const results = filterRows(
+        			rows,
+        			"Username",  username
+    			);
+
+    			console.log(results);
+			return results;
+		}
+
+
+	input.addEventListener("keyup", () => {
+		if(input.value.length > 0){
+			button.disabled = false;
+			input.value = capitalizeFirstWord(input.value)
+		}else{
+			button.disabled = true;
+		}
+		username = input.value;
+	});
+
+
+	button.addEventListener("click",  async () => {
+		username = input.value;
+		box.style.display = "block";
+		count.innerHTML = `Loading Coins`;
+		const coin = await loadFilteredCoinData();
+		var coins = 0;
+		console.log(coin.length);
+		if (coin.length > 0){
+			coins = coin[0][12];
+		}
+		count.innerHTML = `${username} has ${coins} coins!`;
+
+		
+	});
+}
+main();
+	
+</script>
+</body>
+</html> 
