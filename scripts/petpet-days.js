@@ -1063,7 +1063,7 @@ export const petpetDays = [{
 		    day: "1",
 		    petpet: "Szoldgee Sheep",
 		    class: "pank",
-            upcoming: "Upcoming",
+            upcoming: "Today",
             key: "szoldgee-sheep",
             evolution: "Unevolved",
             clan: "Common",

@@ -413,4 +413,9 @@ export const communityArt = [{
 		    prompt: "Floss of the Month: Nick",
 		    position:"center",
 		    artist: "Ninjagomonster"
+	    },{
+		    artlink: "https://f2.toyhou.se/file/f2-toyhou-se/images/132123308_Vw9RTsS4Bt6QLHm.png",
+		    prompt: "Floss of the Month: Nick",
+		    position:"center",
+		    artist: "Katsumi-draws"
 	    }];
