@@ -26,7 +26,7 @@ export const prizeList = [{
 	    },{
 		    title: "Unlimited MYO",
 		    image: "https://f2.toyhou.se/file/f2-toyhou-se/images/110813603_nGDpKb0H9dNp35T.png",
-		    blurb: "#N/A",
+		    blurb: "Unlimited clan myo for this month's Clans! This month is the Zeta Clan and Psi Clan! Use this to create an unlimited MYO! You can use any flavor and can add any traits! Remember to get your MYO approved in the Discord server! ",
 		    cost: "20"
 	    },{
 		    title: "Dollfloss MYO",
