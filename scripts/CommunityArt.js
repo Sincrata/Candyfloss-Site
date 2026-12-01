@@ -408,4 +408,9 @@ export const communityArt = [{
 		    prompt: "Floss of the Month: Nick",
 		    position:"center",
 		    artist: "LuckyKitty01"
+	    },{
+		    artlink: "https://file.garden/ZdrPqBPsnD-ojeTG/image_2026-11-30_170511819.png",
+		    prompt: "Floss of the Month: Nick",
+		    position:"center",
+		    artist: "Ninjagomonster"
 	    }];
