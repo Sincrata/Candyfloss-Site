@@ -39,7 +39,7 @@ class Nav extends HTMLElement {
 			<div class="dropdown" >
 				<a>Activities</a>
 				<div class="dropdown-content nav3" id="nav3">
-								<a href="/events/chionibingo.html">Giftbox Bingo Event</a>
+								<a href="/events/chioni-bingo-26.html">Giftbox Bingo Event</a>
             			      	<a href="/activities/achievements.html">Achievements</a>
             			      	<a href="/shops/gachapon.html">Floss Gachapon</a>
             			      	<a href="/activities/shows.html">Show Events</a>

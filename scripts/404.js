@@ -31,6 +31,9 @@ const redirects = {
     "/petpets/phi": "/info/petpets/phi.html",
     "/petpets/omicron.html": "/info/petpets/omicron.html",
     "/petpets/omicron": "/info/petpets/omicron.html",
+
+    "/events/chionibingo.html": "/events/chioni-bingo-26.html",
+    "/events/chionibingo": "/events/chioni-bingo-26.html",
 };
 
 const currentUrl = new URL(window.location.href);

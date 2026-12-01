@@ -9,7 +9,6 @@ const options = { timeZone: "America/Chicago" };
 var currentMonth = Number(new Intl.DateTimeFormat("en-US", { ...options, month: "numeric" }).format(now));
 var currentDay = Number(new Intl.DateTimeFormat("en-US", { ...options, day: "numeric" }).format(now));
 const currentYear = Number(new Intl.DateTimeFormat("en-US", { ...options, year: "numeric" }).format(now));
-
 var todayCST = new Date(currentYear, currentMonth - 1, currentDay);
 
 function toDate(str) {
