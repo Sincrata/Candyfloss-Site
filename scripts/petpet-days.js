@@ -1073,7 +1073,7 @@ export const petpetDays = [{
 		    day: "3",
 		    petpet: "Paizo Dog",
 		    class: "berry",
-            upcoming: "Today",
+            upcoming: "No",
             key: "paizo-dog",
             evolution: "Unevolved",
             clan: "Epsilon",
