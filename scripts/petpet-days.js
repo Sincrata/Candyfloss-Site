@@ -1103,7 +1103,7 @@ export const petpetDays = [{
 		    day: "12",
 		    petpet: "Flogasaurous Rex",
 		    class: "green",
-            upcoming: "No",
+            upcoming: "Upcoming",
             key: "rex",
             evolution: "Evolved",
             clan: "Alpha",
