@@ -1083,7 +1083,7 @@ export const petpetDays = [{
 		    day: "6",
 		    petpet: "Se'eh Khoar",
 		    class: "purple",
-            upcoming: "Today",
+            upcoming: "No",
             key: "seeh-khoar",
             evolution: "Unevolved",
             clan: "Rho",
