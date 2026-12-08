@@ -423,4 +423,9 @@ export const communityArt = [{
 		    prompt: "Gizmos and Whirlidids",
 		    position:"center",
 		    artist: "Aquilapurr"
+	    },{
+		    artlink: "https://f2.toyhou.se/file/f2-toyhou-se/images/132506457_Qg1C7wIr5PULNOQ.png",
+		    prompt: "Breakfast Time Art Prompt",
+		    position:"center",
+		    artist: "g0thieg0re"
 	    }];
