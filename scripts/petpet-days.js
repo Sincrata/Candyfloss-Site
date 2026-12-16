@@ -1113,7 +1113,7 @@ export const petpetDays = [{
 		    day: "15",
 		    petpet: "Kumimic",
 		    class: "yellow",
-            upcoming: "Today",
+            upcoming: "No",
             key: "kumimic",
             evolution: "Unevolved",
             clan: "Lambda",
