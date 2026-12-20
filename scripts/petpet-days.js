@@ -1143,7 +1143,7 @@ export const petpetDays = [{
 		    day: "27",
 		    petpet: "Spirifligh",
 		    class: "pank",
-            upcoming: "No",
+            upcoming: "Upcoming",
             key: "spirifligh",
             evolution: "Evolved",
             clan: "Omega",
