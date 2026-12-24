@@ -4,30 +4,30 @@
                 "current":[
                     {
 
-            "title": "Rainbow Daze",
+            "title": "Dashing Through the Snow",
             "type": "Prompt",
             "medium": "Art",
-            "banner": "rainbow.png",
-            "text": "Harness all the colors of the rainbow in this art prompt! Draw your candyfloss in a rainbow themed illustration! Use as many ROYGBIV colors as you can and have fun with it! The accurate colors of your candyfloss will not be a requirement for this prompt so you can go wild with their colors as an artistic expression! Draw your candyfloss covered in colors for this prompt!",
-            "badge": "rainbow.png",
-            "start": "11/1/2026",
-            "end": "11/30/2026",
+            "banner": "snow.png",
+            "text": "Snow is falling! Kittens calling! It's holiday cheer! Draw your Candyfloss playing (or suffering) in the snow to earn a badge this christmas season! Whether it's a pleasant bright afternoon with their friends and family, or struggling through a blistering ice storm, we want to see your Floss in the snow!",
+            "badge": "snow.png",
+            "start": "12/1/2026",
+            "end": "12/31/2026",
             "link": "",
-            "position": "50%",
-            "blurb": "Harness all the colors of the rainbow!  Draw your candyfloss covered in colors for this prompt!\n"
+            "position": "100%",
+            "blurb": "Snow is falling! Kittens calling! It's holiday cheer! Draw your Candyfloss playing (or suffering) in the snow to earn a badge this christmas season"
         },{
 
-            "title": "Heroes and Villains",
+            "title": "Gizmos and Whirlidids",
             "type": "Prompt",
-            "medium": "Lit",
-            "banner": "hero.png",
-            "text": "It's a bird! It's a plane! It's a Candyfloss Hero! Most Candyfloss harness some amount of their clan's signiture power, but certain individuals - through talent or training - have immense power that they may use to fight crime or to cause it! Write a short story about your candyfloss as a Kappan hero or villain in the style of American Superhero Comics. Up, up and away with tights and capes!",
-            "badge": "hero.png",
-            "start": "11/1/2026",
-            "end": "11/30/2026",
+            "medium": "Art",
+            "banner": "gear.png",
+            "text": "Zeta is the clan of mechanisms and gearboxes! Join the Zeta engineers in this steampunk inspired prompt! Draw your floss interacting with, building, repairing, or battling against a Zetan rustbucket robot! Wrenches and oil stains included, we want to see your floss in a Zetan workshop!",
+            "badge": "gear.png",
+            "start": "12/1/2026",
+            "end": "12/31/2026",
             "link": "",
-            "position": "15%",
-            "blurb": "Write a short story about your candyfloss as a Kappan hero or villain in the style of American Superhero Comics. Up, up and away with tights and capes!"
+            "position": "0%",
+            "blurb": "Join the Zeta engineers in this steampunk inspired prompt! Draw your floss interacting with, building, repairing, or battling against a Zetan rustbucket robot!"
         }
                 ],
                 "past": [
@@ -213,6 +213,32 @@
             "link": "",
             "position": "85%",
             "blurb": "Draw your floss in their pajamas alone or with a whole Slumber Party of friends in the Sweet Dreams art Prompt!"
+        },{
+
+            "title": "Rainbow Daze",
+            "type": "Prompt",
+            "medium": "Art",
+            "banner": "rainbow.png",
+            "text": "Harness all the colors of the rainbow in this art prompt! Draw your candyfloss in a rainbow themed illustration! Use as many ROYGBIV colors as you can and have fun with it! The accurate colors of your candyfloss will not be a requirement for this prompt so you can go wild with their colors as an artistic expression! Draw your candyfloss covered in colors for this prompt!",
+            "badge": "rainbow.png",
+            "start": "11/1/2026",
+            "end": "11/30/2026",
+            "link": "",
+            "position": "50%",
+            "blurb": "Harness all the colors of the rainbow!  Draw your candyfloss covered in colors for this prompt!\n"
+        },{
+
+            "title": "Heroes and Villains",
+            "type": "Prompt",
+            "medium": "Lit",
+            "banner": "hero.png",
+            "text": "It's a bird! It's a plane! It's a Candyfloss Hero! Most Candyfloss harness some amount of their clan's signiture power, but certain individuals - through talent or training - have immense power that they may use to fight crime or to cause it! Write a short story about your candyfloss as a Kappan hero or villain in the style of American Superhero Comics. Up, up and away with tights and capes!",
+            "badge": "hero.png",
+            "start": "11/1/2026",
+            "end": "11/30/2026",
+            "link": "",
+            "position": "15%",
+            "blurb": "Write a short story about your candyfloss as a Kappan hero or villain in the style of American Superhero Comics. Up, up and away with tights and capes!"
         }
                 ],
                 "future": [
@@ -268,32 +294,6 @@
             "link": "",
             "position": "",
             "blurb": ""
-        },{
-
-            "title": "Dashing Through the Snow",
-            "type": "Prompt",
-            "medium": "Art",
-            "banner": "snow.png",
-            "text": "Snow is falling! Kittens calling! It's holiday cheer! Draw your Candyfloss playing (or suffering) in the snow to earn a badge this christmas season! Whether it's a pleasant bright afternoon with their friends and family, or struggling through a blistering ice storm, we want to see your Floss in the snow!",
-            "badge": "snow.png",
-            "start": "12/1/2026",
-            "end": "12/31/2026",
-            "link": "",
-            "position": "100%",
-            "blurb": "Snow is falling! Kittens calling! It's holiday cheer! Draw your Candyfloss playing (or suffering) in the snow to earn a badge this christmas season"
-        },{
-
-            "title": "Gizmos and Whirlidids",
-            "type": "Prompt",
-            "medium": "Art",
-            "banner": "gear.png",
-            "text": "Zeta is the clan of mechanisms and gearboxes! Join the Zeta engineers in this steampunk inspired prompt! Draw your floss interacting with, building, repairing, or battling against a Zetan rustbucket robot! Wrenches and oil stains included, we want to see your floss in a Zetan workshop!",
-            "badge": "gear.png",
-            "start": "12/1/2026",
-            "end": "12/31/2026",
-            "link": "",
-            "position": "0%",
-            "blurb": "Join the Zeta engineers in this steampunk inspired prompt! Draw your floss interacting with, building, repairing, or battling against a Zetan rustbucket robot!"
         }
                 ]
             },
@@ -301,17 +301,17 @@
                 "current":[
                      {
 
-            "title": "Floss of the Month: Nick",
+            "title": "Floss of the Month: Tori",
             "type": "FOTM",
             "medium": "Art",
-            "banner": "nick.png",
-            "text": "The floss of the month for November is <a href=\"https://toyhou.se/12341078.nick\"> Nick!</a> Nick is known as an adventurous, energetic, and determined floss. They try their best to support and listen to their loved ones, even if sometimes they seem overbearing. As for hobbies, they love exploring, crafting, and astrology. Nick is also skilled with it's ability, using it to craft paths in the sky to 'fly' above heavy foot traffic. When traveling, it often makes small bat houses for jawbreaker bats it finds! At home in Chi, xe tends to xyr little garden, makes candles, and spends time with xyr close ones. <br><br>Nick belongs to <a href=\"https://toyhou.se/NifeWoofy\"> NifeWoofy!</a> NifeWoofy is a wonderful, active, long-time member of the community. They often participate in events and share their wonderful art in the server. They put a lot of love into making profiles and icons for their characters too. Sometimes they share free to use resources as well such as cute outfit lines and family bases. When chatting, Nife is friendly and polite, often leaving kind and helpful comments. Thank you for bringing such warm energy to the group, Nife!  ",
-            "badge": "nick.png",
-            "start": "11/1/2026",
-            "end": "11/30/2026",
-            "link": "https://toyhou.se/12341078.nick",
+            "banner": "tori.png",
+            "text": "The floss of the month for December is <a href=\"https://toyhou.se/37667474.tori\">Tori!</a> Don't let his small stature fool you, this honeyfloss is a great and powerful witch! Tori is a determined and kind floss who loves to brew suspicious potions and cast magic in the land of Delta! He can often get caught up in his exciteement and ramble on about his love of magic for ages. What crazy shenanigans will Tori and his friends be getting up to next?<br><br>Tori belongs to our community member <a href=\"https://toyhou.se/Narudyne\">Narudyne</a>! Narudyne is a beloved member of our candyfloss community! They are always a delight, giving others encouragement and getting excited about the candyfloss in our servers. It's always a pleasure to see Narudyne's adorable fluffy art and designs and we can't wait to see more in the future! We hope you will all give Narudyne a big congrats if you see them around the server this month! Thank you for being a valuable part of our community!",
+            "badge": "tori.png",
+            "start": "12/1/2026",
+            "end": "12/31/2026",
+            "link": "https://toyhou.se/37667474.tori",
             "position": "50%",
-            "blurb": "The floss of the month for November is <a href=\"https://toyhou.se/12341078.nick\"> Nick!</a> Nick is known as an adventurous, energetic, and determined floss. Nick belongs to <a href=\"https://toyhou.se/NifeWoofy\"> NifeWoofy!</a> Thank you for bringing such warm energy to the group, Nife!  "
+            "blurb": "The floss of the month for December is <a href=\"https://toyhou.se/37667474.tori\">Tori!</a> Don't let his small stature fool you, this honeyfloss is a great and powerful witch! We hope you will all give <a href=\"https://toyhou.se/Narudyne\">Narudyne</a> a big congrats if you see them around the server this month! Thank you for being a valuable part of our community!"
         }
                 ],
                 "past": [
@@ -393,23 +393,23 @@
             "link": "https://toyhou.se/13805684.ether",
             "position": "50%",
             "blurb": "Floss of the month for October is <A href=\"https://toyhou.se/13805684.ether\">Ether</a>!<br> Ether is a nonbinary sugarfloss who loves reading books and napping around the house. When they are not found napping though, they are likely either recommending books to the customers at their job as a bookstore clerk, or trying out new hobbies. <br><br>Ether belongs to <a href=\"https://toyhou.se/Axototlduck\">Axototlduck</a>! We are so glad to have you with us, Axototlduck, hope for many more fun years to come!"
+        },{
+
+            "title": "Floss of the Month: Nick",
+            "type": "FOTM",
+            "medium": "Art",
+            "banner": "nick.png",
+            "text": "The floss of the month for November is <a href=\"https://toyhou.se/12341078.nick\"> Nick!</a> Nick is known as an adventurous, energetic, and determined floss. They try their best to support and listen to their loved ones, even if sometimes they seem overbearing. As for hobbies, they love exploring, crafting, and astrology. Nick is also skilled with it's ability, using it to craft paths in the sky to 'fly' above heavy foot traffic. When traveling, it often makes small bat houses for jawbreaker bats it finds! At home in Chi, xe tends to xyr little garden, makes candles, and spends time with xyr close ones. <br><br>Nick belongs to <a href=\"https://toyhou.se/NifeWoofy\"> NifeWoofy!</a> NifeWoofy is a wonderful, active, long-time member of the community. They often participate in events and share their wonderful art in the server. They put a lot of love into making profiles and icons for their characters too. Sometimes they share free to use resources as well such as cute outfit lines and family bases. When chatting, Nife is friendly and polite, often leaving kind and helpful comments. Thank you for bringing such warm energy to the group, Nife!  ",
+            "badge": "nick.png",
+            "start": "11/1/2026",
+            "end": "11/30/2026",
+            "link": "https://toyhou.se/12341078.nick",
+            "position": "50%",
+            "blurb": "The floss of the month for November is <a href=\"https://toyhou.se/12341078.nick\"> Nick!</a> Nick is known as an adventurous, energetic, and determined floss. Nick belongs to <a href=\"https://toyhou.se/NifeWoofy\"> NifeWoofy!</a> Thank you for bringing such warm energy to the group, Nife!  "
         }
                 ],
                 "future": [
-                    {
-
-            "title": "Floss of the Month: Tori",
-            "type": "FOTM",
-            "medium": "Art",
-            "banner": "tori.png",
-            "text": "The floss of the month for December is <a href=\"https://toyhou.se/37667474.tori\">Tori!</a> Don't let his small stature fool you, this honeyfloss is a great and powerful witch! Tori is a determined and kind floss who loves to brew suspicious potions and cast magic in the land of Delta! He can often get caught up in his exciteement and ramble on about his love of magic for ages. What crazy shenanigans will Tori and his friends be getting up to next?<br><br>Tori belongs to our community member <a href=\"https://toyhou.se/Narudyne\">Narudyne<a>! Narudyne is a beloveed member of our candyfloss community! They are always a delight, giving others encouragement and getting excited about the candyfloss in our servers. It's always a pleasure to see Narudyne's adorable fluffy art and designs and we can't wait to see more in the future! We hope you will all give Narudyne a big congrats if you see them around the server this month! Thank you for being a valuable part of our community!",
-            "badge": "tori.png",
-            "start": "12/1/2026",
-            "end": "12/31/2026",
-            "link": "https://toyhou.se/37667474.tori",
-            "position": "50%",
-            "blurb": "The floss of the month for December is <a href=\"https://toyhou.se/37667474.tori\">Tori!</a> Don't let his small stature fool you, this honeyfloss is a great and powerful witch! We hope you will all give <a href=\"https://toyhou.se/Narudyne\">Narudyne<a> a big congrats if you see them around the server this month! Thank you for being a valuable part of our community!"
-        }
+                    
                 ]
             }
         }

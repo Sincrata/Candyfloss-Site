@@ -413,4 +413,19 @@ export const communityArt = [{
 		    prompt: "Floss of the Month: Nick",
 		    position:"center",
 		    artist: "Ninjagomonster"
+	    },{
+		    artlink: "https://f2.toyhou.se/file/f2-toyhou-se/images/132123308_Vw9RTsS4Bt6QLHm.png",
+		    prompt: "Floss of the Month: Nick",
+		    position:"center",
+		    artist: "Katsumi-draws"
+	    },{
+		    artlink: "https://f2.toyhou.se/file/f2-toyhou-se/watermarks/132326611_OzamI3xWe.png",
+		    prompt: "Gizmos and Whirlidids",
+		    position:"center",
+		    artist: "Aquilapurr"
+	    },{
+		    artlink: "https://f2.toyhou.se/file/f2-toyhou-se/images/132506457_Qg1C7wIr5PULNOQ.png",
+		    prompt: "Breakfast Time Art Prompt",
+		    position:"center",
+		    artist: "g0thieg0re"
 	    }];
