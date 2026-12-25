@@ -428,4 +428,9 @@ export const communityArt = [{
 		    prompt: "Breakfast Time Art Prompt",
 		    position:"center",
 		    artist: "g0thieg0re"
+	    },{
+		    artlink: "https://f2.toyhou.se/file/f2-toyhou-se/images/133362199_sBUb5H8AYtSUiSo.png",
+		    prompt: "Dashing Through the Snow",
+		    position:"center",
+		    artist: "Countless"
 	    }];
